@@ -1,0 +1,13 @@
+ USER :
+ javac -cp ".;lib/*" LibraryUserMain.java
+ java -cp ".;lib/*" LibraryUserMain
+
+ ADMIN:
+ javac -cp ".;lib/*" LibraryAdminMain.java DBConnection.java
+ java -cp ".;lib/*" LibraryAdminMain
+
+javac -cp ".;lib/*" main/*.java gui/*.java
+java -cp ".;lib/*" gui.LoginFrame
+
+javac -cp ".;lib/*" main/*.java gui/*.java
+java -cp ".;lib/*" gui.AdminLoginFrame
